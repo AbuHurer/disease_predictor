@@ -120,5 +120,3 @@ MIT License (or as suits your organization)
 
 Enjoy predicting disease outcomes with machine learning!  
 Let us know if you need more features or support.
-
-**Edit and expand as needed for your team!**
